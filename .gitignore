@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains secrets)
+.env
+
+# Python virtual environment
+venv/
+
+# IDE settings
+.vscode/
+
+# Local vote data
+votes.json
+
+# Eye dataset (large binary files)
+eye_dataset/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Nested project (if any)
+voting-system/
