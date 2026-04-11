@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: smart-voter-verification
+    runtime: node
+    repo: https://github.com/Tamilmaya05/voter-system
+    branch: main
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: free
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_KEY
+        sync: false
+      - key: NODE_ENV
+        value: production
